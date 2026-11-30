@@ -183,8 +183,8 @@
     "countdown": true,
     "active": true,
     "bgColors": [
-      "#800000",
-      "#800000"
+      "#530000",
+      "#530000"
     ],
     "bannerType": "product",
     "popupPosition": "bottom-center",
@@ -204,6 +204,6 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-11-30T23:31:24.240Z"
+    "updatedAt": "2026-11-30T23:31:47.213Z"
   }
 ]
