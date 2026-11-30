@@ -174,5 +174,36 @@
     "discountType": "percent",
     "expiry": "27. 11. 2026",
     "updatedAt": "2026-11-27T11:10:03.267Z"
+  },
+  {
+    "title": "Špeciálna zľava -10%",
+    "text": "",
+    "codeLabel": "s kódom",
+    "rotatingText": [],
+    "countdown": true,
+    "active": true,
+    "bgColors": [
+      "#800000",
+      "#800000"
+    ],
+    "bannerType": "product",
+    "popupPosition": "bottom-center",
+    "bannerStyle": {
+      "textColor": "#ffffff",
+      "fontSize": "15px",
+      "height": "auto",
+      "borderRadius": "6px",
+      "rotationEffect": "fade",
+      "rotationSpeed": 6,
+      "productTitleFontSize": "15px",
+      "productSecondaryFontSize": "14px"
+    },
+    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
+    "code": "OFFICE10",
+    "store": "DesignShop Sk",
+    "discount": "10,00",
+    "discountType": "percent",
+    "expiry": "8. 12. 2026",
+    "updatedAt": "2026-11-30T23:31:24.240Z"
   }
 ]
