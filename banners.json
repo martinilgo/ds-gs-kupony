@@ -233,7 +233,8 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T07:16:00.616Z"
+    "updatedAt": "2026-12-01T07:16:00.616Z",
+    "productGroupId": "53"
   },
   {
     "title": "Špeciálna zľava -10% na kancelársky nábytok do 8.12.",
@@ -293,6 +294,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T08:06:58.488Z"
+    "updatedAt": "2026-12-01T08:06:58.488Z",
+    "productGroupId": "53"
   }
 ]
