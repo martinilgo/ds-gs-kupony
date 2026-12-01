@@ -26,8 +26,14 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T10:09:51.402Z",
-    "jointBanner": true
+    "updatedAt": "2026-12-01T11:20:31.286Z",
+    "jointBanner": true,
+    "links": [
+      {
+        "text": "kancelársky nábytok",
+        "url": "https://www.design-shop.sk/kancelarsky-nabytok/"
+      }
+    ]
   },
   {
     "title": "Speciální sleva 10 % na kancelářský nábytek – platí do 8. 12.",
@@ -56,8 +62,14 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T10:09:51.402Z",
-    "jointBanner": true
+    "updatedAt": "2026-12-01T11:20:31.286Z",
+    "jointBanner": true,
+    "links": [
+      {
+        "text": "kancelářský nábytek",
+        "url": "https://www.design-shop.cz/kancelarsky-nabytek/"
+      }
+    ]
   },
   {
     "title": "Špeciálna zľava -10% pre vašu kanceláriu",
@@ -88,7 +100,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T10:09:51.402Z",
+    "updatedAt": "2026-12-01T11:20:31.286Z",
     "productGroupId": "53",
     "jointBanner": true
   },
@@ -121,7 +133,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T10:09:51.402Z",
+    "updatedAt": "2026-12-01T11:20:31.286Z",
     "productGroupId": "53",
     "jointBanner": true
   },
