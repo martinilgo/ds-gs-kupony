@@ -207,37 +207,6 @@
     "updatedAt": "2026-11-30T23:32:26.304Z"
   },
   {
-    "title": "Speciální sleva pro vaši kancelář",
-    "text": "",
-    "codeLabel": "s kódem",
-    "rotatingText": [],
-    "countdown": true,
-    "active": true,
-    "bgColors": [
-      "#681515",
-      "#681515"
-    ],
-    "bannerType": "product",
-    "popupPosition": "bottom-center",
-    "bannerStyle": {
-      "textColor": "#ffffff",
-      "fontSize": "15px",
-      "height": "auto",
-      "borderRadius": "6px",
-      "rotationEffect": "fade",
-      "rotationSpeed": 6,
-      "productTitleFontSize": "15px",
-      "productSecondaryFontSize": "14px"
-    },
-    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
-    "code": "OFF10",
-    "store": "DesignShop Cz",
-    "discount": "10,00",
-    "discountType": "percent",
-    "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T07:08:54.088Z"
-  },
-  {
     "title": "Špeciálna zľava -10% pre vašu kanceláriu",
     "text": "",
     "codeLabel": "s kódom",
@@ -267,5 +236,36 @@
     "discountType": "percent",
     "expiry": "8. 12. 2026",
     "updatedAt": "2026-12-01T07:09:51.145Z"
+  },
+  {
+    "title": "Speciální sleva -10% pro vaši kancelář",
+    "text": "",
+    "codeLabel": "s kódem",
+    "rotatingText": [],
+    "countdown": true,
+    "active": true,
+    "bgColors": [
+      "#681515",
+      "#681515"
+    ],
+    "bannerType": "product",
+    "popupPosition": "bottom-center",
+    "bannerStyle": {
+      "textColor": "#ffffff",
+      "fontSize": "15px",
+      "height": "auto",
+      "borderRadius": "6px",
+      "rotationEffect": "fade",
+      "rotationSpeed": 6,
+      "productTitleFontSize": "15px",
+      "productSecondaryFontSize": "14px"
+    },
+    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
+    "code": "OFF10",
+    "store": "DesignShop Cz",
+    "discount": "10,00",
+    "discountType": "percent",
+    "expiry": "8. 12. 2026",
+    "updatedAt": "2026-12-01T07:10:19.647Z"
   }
 ]
