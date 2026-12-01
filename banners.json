@@ -241,10 +241,8 @@
     "title": "Speciální sleva pro vaši kancelář",
     "text": "",
     "codeLabel": "s kódem",
-    "rotatingText": [
-      "Špeciálna zľava pro vaši kancelár - OFF10"
-    ],
-    "countdown": false,
+    "rotatingText": [],
+    "countdown": true,
     "active": true,
     "bgColors": [
       "#681515",
@@ -268,6 +266,6 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T07:08:26.017Z"
+    "updatedAt": "2026-12-01T07:08:54.088Z"
   }
 ]
