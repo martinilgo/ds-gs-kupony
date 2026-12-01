@@ -1,5 +1,131 @@
 [
   {
+    "title": "Špeciálna zľava -10% na kancelársky nábytok do 8.12.",
+    "text": "",
+    "codeLabel": "s kódom",
+    "rotatingText": [],
+    "countdown": false,
+    "active": true,
+    "bgColors": [
+      "#480f0f",
+      "#480f0f"
+    ],
+    "bannerType": "topbar",
+    "popupPosition": "bottom-center",
+    "bannerStyle": {
+      "textColor": "#ffffff",
+      "fontSize": "13px",
+      "height": "auto",
+      "borderRadius": "0px",
+      "rotationEffect": "fade",
+      "rotationSpeed": 6
+    },
+    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
+    "code": "OFF10",
+    "store": "DesignShop Sk",
+    "discount": "10,00",
+    "discountType": "percent",
+    "expiry": "8. 12. 2026",
+    "updatedAt": "2026-12-01T09:49:48.274Z",
+    "jointBanner": true
+  },
+  {
+    "title": "Speciální sleva 10 % na kancelářský nábytek – platí do 8. 12.",
+    "text": "",
+    "codeLabel": "s kódem",
+    "rotatingText": [],
+    "countdown": false,
+    "active": true,
+    "bgColors": [
+      "#480f0f",
+      "#480f0f"
+    ],
+    "bannerType": "topbar",
+    "popupPosition": "bottom-center",
+    "bannerStyle": {
+      "textColor": "#ffffff",
+      "fontSize": "13px",
+      "height": "auto",
+      "borderRadius": "0px",
+      "rotationEffect": "fade",
+      "rotationSpeed": 6
+    },
+    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
+    "code": "OFF10",
+    "store": "DesignShop Cz",
+    "discount": "10,00",
+    "discountType": "percent",
+    "expiry": "8. 12. 2026",
+    "updatedAt": "2026-12-01T09:49:48.274Z",
+    "jointBanner": true
+  },
+  {
+    "title": "Špeciálna zľava -10% pre vašu kanceláriu",
+    "text": "",
+    "codeLabel": "s kódom",
+    "rotatingText": [],
+    "countdown": true,
+    "active": true,
+    "bgColors": [
+      "#711717",
+      "#711717"
+    ],
+    "bannerType": "product",
+    "popupPosition": "bottom-center",
+    "bannerStyle": {
+      "textColor": "#ffffff",
+      "fontSize": "15px",
+      "height": "auto",
+      "borderRadius": "6px",
+      "rotationEffect": "fade",
+      "rotationSpeed": 6,
+      "productTitleFontSize": "15px",
+      "productSecondaryFontSize": "14px"
+    },
+    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
+    "code": "OFF10",
+    "store": "DesignShop Sk",
+    "discount": "10,00",
+    "discountType": "percent",
+    "expiry": "8. 12. 2026",
+    "updatedAt": "2026-12-01T09:49:48.274Z",
+    "productGroupId": "53",
+    "jointBanner": true
+  },
+  {
+    "title": "Speciální sleva -10% pro vaši kancelář",
+    "text": "",
+    "codeLabel": "s kódem",
+    "rotatingText": [],
+    "countdown": true,
+    "active": true,
+    "bgColors": [
+      "#711717",
+      "#711717"
+    ],
+    "bannerType": "product",
+    "popupPosition": "bottom-center",
+    "bannerStyle": {
+      "textColor": "#ffffff",
+      "fontSize": "15px",
+      "height": "auto",
+      "borderRadius": "6px",
+      "rotationEffect": "fade",
+      "rotationSpeed": 6,
+      "productTitleFontSize": "15px",
+      "productSecondaryFontSize": "14px"
+    },
+    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
+    "code": "OFF10",
+    "store": "DesignShop Cz",
+    "discount": "10,00",
+    "discountType": "percent",
+    "expiry": "8. 12. 2026",
+    "updatedAt": "2026-12-01T09:49:48.274Z",
+    "productGroupId": "53",
+    "jointBanner": true
+  },
+  {
     "title": "⚡Flash zľava.",
     "text": "Využite zľavový kód pri nákupe. Platnosť do: 31. 10. 2026",
     "countdown": true,
@@ -174,127 +300,5 @@
     "discountType": "percent",
     "expiry": "27. 11. 2026",
     "updatedAt": "2026-11-27T11:10:03.267Z"
-  },
-  {
-    "title": "Speciální sleva 10 % na kancelářský nábytek – platí do 8. 12.",
-    "text": "",
-    "codeLabel": "s kódem",
-    "rotatingText": [],
-    "countdown": false,
-    "active": true,
-    "bgColors": [
-      "#661515",
-      "#661515"
-    ],
-    "bannerType": "topbar",
-    "popupPosition": "bottom-center",
-    "bannerStyle": {
-      "textColor": "#ffffff",
-      "fontSize": "13px",
-      "height": "auto",
-      "borderRadius": "0px",
-      "rotationEffect": "fade",
-      "rotationSpeed": 6
-    },
-    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
-    "code": "OFF10",
-    "store": "DesignShop Cz",
-    "discount": "10,00",
-    "discountType": "percent",
-    "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T07:16:00.616Z"
-  },
-  {
-    "title": "Speciální sleva -10% pro vaši kancelář",
-    "text": "",
-    "codeLabel": "s kódem",
-    "rotatingText": [],
-    "countdown": true,
-    "active": true,
-    "bgColors": [
-      "#681515",
-      "#681515"
-    ],
-    "bannerType": "product",
-    "popupPosition": "bottom-center",
-    "bannerStyle": {
-      "textColor": "#ffffff",
-      "fontSize": "15px",
-      "height": "auto",
-      "borderRadius": "6px",
-      "rotationEffect": "fade",
-      "rotationSpeed": 6,
-      "productTitleFontSize": "15px",
-      "productSecondaryFontSize": "14px"
-    },
-    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
-    "code": "OFF10",
-    "store": "DesignShop Cz",
-    "discount": "10,00",
-    "discountType": "percent",
-    "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T07:16:00.616Z",
-    "productGroupId": "53"
-  },
-  {
-    "title": "Špeciálna zľava -10% na kancelársky nábytok do 8.12.",
-    "text": "",
-    "codeLabel": "s kódom",
-    "rotatingText": [],
-    "countdown": false,
-    "active": true,
-    "bgColors": [
-      "#480f0f",
-      "#480f0f"
-    ],
-    "bannerType": "topbar",
-    "popupPosition": "bottom-center",
-    "bannerStyle": {
-      "textColor": "#ffffff",
-      "fontSize": "13px",
-      "height": "auto",
-      "borderRadius": "0px",
-      "rotationEffect": "fade",
-      "rotationSpeed": 6
-    },
-    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
-    "code": "OFF10",
-    "store": "DesignShop Sk",
-    "discount": "10,00",
-    "discountType": "percent",
-    "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T08:06:58.488Z"
-  },
-  {
-    "title": "Špeciálna zľava -10% pre vašu kanceláriu",
-    "text": "",
-    "codeLabel": "s kódom",
-    "rotatingText": [],
-    "countdown": true,
-    "active": true,
-    "bgColors": [
-      "#711717",
-      "#711717"
-    ],
-    "bannerType": "product",
-    "popupPosition": "bottom-center",
-    "bannerStyle": {
-      "textColor": "#ffffff",
-      "fontSize": "15px",
-      "height": "auto",
-      "borderRadius": "6px",
-      "rotationEffect": "fade",
-      "rotationSpeed": 6,
-      "productTitleFontSize": "15px",
-      "productSecondaryFontSize": "14px"
-    },
-    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
-    "code": "OFF10",
-    "store": "DesignShop Sk",
-    "discount": "10,00",
-    "discountType": "percent",
-    "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T08:06:58.488Z",
-    "productGroupId": "53"
   }
 ]
