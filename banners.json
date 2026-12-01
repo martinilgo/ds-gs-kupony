@@ -267,6 +267,35 @@
     "updatedAt": "2026-12-01T07:14:00.977Z"
   },
   {
+    "title": "Speciální sleva 10 % pro vaši kancelář – platí do 8. 12.",
+    "text": "",
+    "codeLabel": "s kódem",
+    "rotatingText": [],
+    "countdown": false,
+    "active": true,
+    "bgColors": [
+      "#661515",
+      "#661515"
+    ],
+    "bannerType": "topbar",
+    "popupPosition": "bottom-center",
+    "bannerStyle": {
+      "textColor": "#ffffff",
+      "fontSize": "13px",
+      "height": "auto",
+      "borderRadius": "0px",
+      "rotationEffect": "fade",
+      "rotationSpeed": 6
+    },
+    "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
+    "code": "OFF10",
+    "store": "DesignShop Cz",
+    "discount": "10,00",
+    "discountType": "percent",
+    "expiry": "8. 12. 2026",
+    "updatedAt": "2026-12-01T07:15:21.095Z"
+  },
+  {
     "title": "Speciální sleva -10% pro vaši kancelář",
     "text": "",
     "codeLabel": "s kódem",
@@ -295,6 +324,6 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T07:15:11.572Z"
+    "updatedAt": "2026-12-01T07:15:21.095Z"
   }
 ]
