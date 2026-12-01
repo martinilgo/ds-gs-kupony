@@ -26,7 +26,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T11:20:31.286Z",
+    "updatedAt": "2026-12-01T13:11:32.617Z",
     "jointBanner": true,
     "links": [
       {
@@ -62,7 +62,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T11:20:31.286Z",
+    "updatedAt": "2026-12-01T13:11:32.617Z",
     "jointBanner": true,
     "links": [
       {
@@ -79,20 +79,22 @@
     "countdown": true,
     "active": true,
     "bgColors": [
-      "#711717",
-      "#711717"
+      "#e8f1dc",
+      "#e8f1dc"
     ],
     "bannerType": "product",
     "popupPosition": "bottom-center",
     "bannerStyle": {
-      "textColor": "#ffffff",
+      "textColor": "#3f6d1c",
       "fontSize": "15px",
       "height": "auto",
       "borderRadius": "6px",
       "rotationEffect": "fade",
       "rotationSpeed": 6,
       "productTitleFontSize": "15px",
-      "productSecondaryFontSize": "14px"
+      "productSecondaryFontSize": "14px",
+      "productShape": "ticket",
+      "productPrice": "show"
     },
     "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
     "code": "OFF10",
@@ -100,7 +102,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T11:20:31.286Z",
+    "updatedAt": "2026-12-01T13:11:32.617Z",
     "productGroupId": "53",
     "jointBanner": true
   },
@@ -112,20 +114,22 @@
     "countdown": true,
     "active": true,
     "bgColors": [
-      "#711717",
-      "#711717"
+      "#e8f1dc",
+      "#e8f1dc"
     ],
     "bannerType": "product",
     "popupPosition": "bottom-center",
     "bannerStyle": {
-      "textColor": "#ffffff",
+      "textColor": "#3f6d1c",
       "fontSize": "15px",
       "height": "auto",
       "borderRadius": "6px",
       "rotationEffect": "fade",
       "rotationSpeed": 6,
       "productTitleFontSize": "15px",
-      "productSecondaryFontSize": "14px"
+      "productSecondaryFontSize": "14px",
+      "productShape": "ticket",
+      "productPrice": "show"
     },
     "gtmSnippet": "<script>\n/* PROMO_BANNER_APPS_SCRIPT_LOADER_V1 */\n(function () {\n  var s = document.createElement('script');\n  s.src = 'https://script.google.com/macros/s/AKfycbw7Ou1LxAG_nrjKKXbPmuICuUzAwnVfbmVP5iaGwsTg5Q5sTJhS1a-z3_MAaLygvul-/exec?mode=render-js&t=' + Date.now();\n  s.async = true;\n  document.head.appendChild(s);\n})();\n</script>",
     "code": "OFF10",
@@ -133,7 +137,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T11:20:31.286Z",
+    "updatedAt": "2026-12-01T13:11:32.617Z",
     "productGroupId": "53",
     "jointBanner": true
   },
