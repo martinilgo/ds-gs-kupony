@@ -26,7 +26,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T13:11:32.617Z",
+    "updatedAt": "2026-12-03T19:25:33.111Z",
     "jointBanner": true,
     "links": [
       {
@@ -62,7 +62,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T13:11:32.617Z",
+    "updatedAt": "2026-12-03T19:25:33.111Z",
     "jointBanner": true,
     "links": [
       {
@@ -79,13 +79,13 @@
     "countdown": true,
     "active": true,
     "bgColors": [
-      "#e8f1dc",
-      "#e8f1dc"
+      "#f5f5f5",
+      "#f5f5f5"
     ],
     "bannerType": "product",
     "popupPosition": "bottom-center",
     "bannerStyle": {
-      "textColor": "#3f6d1c",
+      "textColor": "#525252",
       "fontSize": "15px",
       "height": "auto",
       "borderRadius": "6px",
@@ -102,7 +102,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T13:11:32.617Z",
+    "updatedAt": "2026-12-03T19:25:33.111Z",
     "productGroupId": "53",
     "jointBanner": true
   },
@@ -114,13 +114,13 @@
     "countdown": true,
     "active": true,
     "bgColors": [
-      "#e8f1dc",
-      "#e8f1dc"
+      "#f5f5f5",
+      "#f5f5f5"
     ],
     "bannerType": "product",
     "popupPosition": "bottom-center",
     "bannerStyle": {
-      "textColor": "#3f6d1c",
+      "textColor": "#525252",
       "fontSize": "15px",
       "height": "auto",
       "borderRadius": "6px",
@@ -137,7 +137,7 @@
     "discount": "10,00",
     "discountType": "percent",
     "expiry": "8. 12. 2026",
-    "updatedAt": "2026-12-01T13:11:32.617Z",
+    "updatedAt": "2026-12-03T19:25:33.111Z",
     "productGroupId": "53",
     "jointBanner": true
   },
